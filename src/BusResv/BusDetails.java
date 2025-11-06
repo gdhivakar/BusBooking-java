@@ -1,7 +1,7 @@
 package BusResv;
 
 public class BusDetails {
-    private String busType;
+    private final String busType;
     private int busNo;
     private boolean busAc;
     private int capacity;
